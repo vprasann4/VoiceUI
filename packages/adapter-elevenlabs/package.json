@@ -1,0 +1,26 @@
+{
+  "name": "@voiceui/adapter-elevenlabs",
+  "version": "0.0.0",
+  "description": "ElevenLabs adapter for voiceui — translates ElevenLabs events to Voice AG-UI",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "echo 'no tests yet'",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@voiceui/ag-ui": "workspace:*",
+    "@11labs/client": "^0.2.0"
+  },
+  "license": "MIT"
+}
